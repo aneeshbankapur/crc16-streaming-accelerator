@@ -41,7 +41,7 @@ pinout:
   uio[0]: "DATA_VALID"
   uio[1]: "INIT"
   uio[2]: "READ_HIGH"
-  uio[3]: ""
+  uio[3]: "POLY_SEL"
   uio[4]: ""
   uio[5]: ""
   uio[6]: ""
